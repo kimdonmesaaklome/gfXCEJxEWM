@@ -1,0 +1,11 @@
+```python
+import random
+
+colors = ['red', 'blue', 'green', 'yellow']
+food = ['pizza', 'burger', 'sushi', 'taco']
+
+random_color = random.choice(colors)
+random_food = random.choice(food)
+
+print("I want to eat", random_food, "because it's my favorite color,", random_color)
+```
